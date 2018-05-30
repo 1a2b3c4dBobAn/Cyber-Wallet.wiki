@@ -7,7 +7,7 @@ Cyber-Wallet Live Demo
 
 * [ MVP List](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/mvp-list)
 
-* Component Hierarchy with Wireframes
+* [Component Hierarchy with Wireframes](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/component-hierarchy)
 
 * Sample State
 
