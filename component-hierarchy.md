@@ -9,6 +9,12 @@
 
 Note: All other components are rendered inside of MainPage
 
+## Session Form
+* SessionFormContainer
+  * SessionForm
+   
+(pic0)
+
 ## Dashboard
 * StockIndexContainer
   * StockIndex
