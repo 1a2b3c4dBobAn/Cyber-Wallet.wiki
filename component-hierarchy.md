@@ -26,17 +26,17 @@ Note: All other components are rendered inside of MainPage
 * StockShowContainer 
   * StockShow
 
-(pic2)
+![pic 2](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-02.jpg)
 
 ## Stock Transaction Form
 * StockFormContainer 
   * StockForm
 
-(pic3)
+![pic 3](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-03.jpg)
 
 ## Stock Search
 * StockSearchIndexContainer 
   * StockSearchIndex
     * StockSearchIndexItem
 
-(pic4)
+![pic4](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-04.jpg)
