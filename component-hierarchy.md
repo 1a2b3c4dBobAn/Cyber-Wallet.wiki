@@ -15,6 +15,7 @@ Note: All other components are rendered inside of MainPage
    
 (pic0)
 
+
 ## Dashboard
 * StockIndexContainer
   * StockIndex
