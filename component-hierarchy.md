@@ -1,7 +1,6 @@
 # React Component Hierarchy with Wireframes
 
 ## Functional Component Hierarchy
-
 * Root
   * App
     * NavBar 
@@ -11,9 +10,9 @@
 Note: All other components are rendered inside of MainPage
 
 ## Dashboard
-*StockIndexContainer
-  *StockIndex
-     *StockIndexItem
+* StockIndexContainer
+  * StockIndex
+     * StockIndexItem
 
 (pic1)
 
