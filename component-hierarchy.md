@@ -13,15 +13,14 @@ Note: All other components are rendered inside of MainPage
 * SessionFormContainer
   * SessionForm
    
-(pic0)
-
+![pic 0](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-05.jpg)
 
 ## Dashboard
 * StockIndexContainer
   * StockIndex
      * StockIndexItem
 
-(pic1)
+![pic 1](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-01.jpg)
 
 ## Stock Show
 * StockShowContainer 
