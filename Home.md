@@ -9,8 +9,8 @@ Cyber-Wallet Live Demo
 
 * [Component Hierarchy with Wireframes](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/component-hierarchy)
 
-* Sample State
-
-* Routes
+* [Sample State](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/state-shape)
 
 * [Database Schema](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/database-schema)
+
+* Routes
