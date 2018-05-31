@@ -91,6 +91,20 @@ const sampleState = {
         timestamp: 1519211811670
       }
     },
+     
+    prices: {
+     1:{
+       id: 1,
+       asset_id: 2,
+       function: TIME_SERIES_WEEKLY,
+       close_prices: [9, 2, 5, 6, 6, 1, 3, 7 ]
+       },
+     2:{
+       id: 1,
+       asset_id: 10,
+       function: TIME_SERIES_WEEKLY,
+       close_prices: [100, 97, 95, 92, 95, 96, 94,100, 97, 95, 92, 95, 96, 94, 92, 95, 96, 94,94,100, 97, 95 ]
+       }      },
 
     assets: {
       1: {
