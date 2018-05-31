@@ -46,7 +46,18 @@
 | name  | string  |not null, unique  |
 | description  | integer  | not_null  |
 | ceo  | string  | not_null |
-| latest_price  | string  | not_null, index, unique |
+| latest_price  | float  | not_null |
+
+## prices
+
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id          | integer   | not null, primary key |
+| asset_id  | array  | not null, foreign key (references assets), indexed  |
+| Last_refreshed  | string  | not null |
+| interval  | integer  | not_null  |
+| time_zone  | string  | not_null |
+| close_prices  | array  | not_null |
 
 ## tags
 | column name | data type | details |
