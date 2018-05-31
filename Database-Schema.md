@@ -59,6 +59,8 @@
 | time_zone  | string  | not_null |
 | close_prices  | array  | not_null |
 
+# Bonus Phase
+
 ## tags
 | column name | data type | details |
 | ------------- | ------------- |------------- |
