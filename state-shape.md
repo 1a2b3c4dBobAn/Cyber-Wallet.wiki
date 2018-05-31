@@ -53,12 +53,12 @@ const sampleState = {
 
 
     watchlists: {
-      2: {
-        id: 2,
-        userId: 2,
+      1: {
+        id: 1,
+        userId: 1,
 
         // Watched assets are stored as an array of Asset.id values
-        assetId: [1]
+        assetId: [7]
       },
 
       2: {
@@ -71,6 +71,16 @@ const sampleState = {
     },
 
     fills: {
+      1191: {
+        id: 1191,
+        assetId: 4,
+        portfolioId: 10,
+        price: 200,
+        size: 20,
+        side: "sell",
+        timestamp: 1519211811670
+      },
+
       1192: {
         id: 1192,
         assetId: 1,
@@ -89,9 +99,6 @@ const sampleState = {
         name: "E Corp",
         description: "E Corp is a multinational conglomerate that makes..",
         ceo: "Phillip Price",
-        numEmployees: 231000,
-        yearFounded: 1901,
-        headquarters: "New York, NY",
         latestPrice: 100
         }
       }
