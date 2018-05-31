@@ -43,7 +43,7 @@
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | symbol  | string  |not null, indexed, unique  |
-| name  | string  |not null, unique  |
+| name  | string  |not null, indexed, unique  |
 | description  | integer  | not_null  |
 | ceo  | string  | not_null |
 | latest_price  | float  | not_null |
