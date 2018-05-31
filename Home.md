@@ -13,4 +13,4 @@ Cyber-Wallet Live Demo
 
 * Routes
 
-* Database Schema
+* [Database Schema](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/database-schema)
