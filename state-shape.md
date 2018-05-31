@@ -51,6 +51,7 @@ const sampleState = {
       }
     },
 
+
     watchlists: {
       2: {
         id: 2,
