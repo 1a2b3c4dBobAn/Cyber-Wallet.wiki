@@ -1,7 +1,6 @@
 const sampleState = {
 
-  entities: {
-
+    entities: {
 
     users: {
       1: {
@@ -15,14 +14,14 @@ const sampleState = {
         id: 2,
         userName: "Paper$Boi",
         email: "Paper$boi@ayeeeee.com",
-        buyingPower: 2000000
+        buyingPower: 1999000
       }
     },
 
 
     portfolios: {
       2: {
-        id: 2,
+        id: 1,
         userId: 2,
         value: 1000,
 
@@ -30,8 +29,24 @@ const sampleState = {
         // this object is dynamically updated by the Fills table.
 
         holdings: {
+          5: 11,
+          9: 30,
+          20: 200
+        }
+      },
+
+      2: {
+        id: 2,
+        userId: 1,
+        value: 1000,
+
+        // holdings are  asset_id: size , key-value pairs
+        // this object is dynamically updated by the Fills table.
+
+        holdings: {
           2: 10,
-          4: 17
+          4: 17,
+          19: 20
         }
       }
     },
@@ -77,22 +92,22 @@ const sampleState = {
         yearFounded: 1901,
         headquarters: "New York, NY",
         latestPrice: 100
+        }
       }
-    }
-  },
+     },
 
-  ui: {
-    loading: true/false
-  },
+     ui: {
+         loading: true/false
+     },
 
-  errors: {
-    login: ["Password does not match email"],
-    tradeForm: ["Insufficient buying power."],
-    tradeForm: ["Insufficient number of assets."],
-  },
+      errors: {
+        login: ["Password does not match email"],
+        tradeForm: ["Insufficient buying power."],
+        tradeForm: ["Insufficient number of assets."],
+      },
 
-  session: {
-    id: 100,
-    email: "test@test.com"
-  }
-};
+     session: {
+        id: 100,
+        email: "test@test.com"
+      }
+  };
