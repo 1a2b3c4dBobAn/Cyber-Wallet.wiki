@@ -27,13 +27,16 @@
 | asset_id  | array  | not null, foreign key (references assets), indexed  |
 
 
-## watchlists
+## fills
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | user_id  | integer  | not null, foreign key (references users), indexed  |
-| asset_id  | array  | not null, foreign key (references assets), indexed  |
-
+| portfolio_id  | integer  | not null, foreign key (references portfolios), indexed  |
+| price  | float  | not null |
+| size  | integer | not null |
+| side  | string  | not null |
+| timestamp  | timestamp  | not null |
 
 ## assets
 | column name | data type | details |
