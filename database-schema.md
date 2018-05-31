@@ -55,7 +55,7 @@
 | id          | integer   | not null, primary key |
 | asset_id  | array  | not null, foreign key (references assets), indexed  |
 | Last_refreshed  | string  | not null |
-| interval  | integer  | not_null  |
+| function  | string  | not_null |
 | time_zone  | string  | not_null |
 | close_prices  | array  | not_null |
 
