@@ -2,9 +2,9 @@
 
 ## Frontend Routes
 
-* 
-* 
-* 
+* /login
+* /signup
+* / - homepage
 * 
 * 
 * 
