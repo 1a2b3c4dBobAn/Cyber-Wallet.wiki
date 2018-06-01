@@ -14,3 +14,5 @@ Cyber-Wallet Live Demo
 * [Database Schema](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/database-schema)
 
 * [Routes](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/Routes)
+
+* [Setup Checklist](https://github.com/appacademy/curriculum/blob/master/react/readings/checklist.md)
