@@ -16,7 +16,14 @@
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | user_id  | integer  | not null, foreign key (references users), indexed  |
-| asset_id  | array  | not null, foreign key (references assets), indexed  |
+
+## watchlistItems
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id          | integer   | not null, primary key  |
+| asset_id  | integer  | not null, foreign key (references assets), indexed  |
+| watchlist_id  | integer  | not null, foreign key (references watchlists), indexed  |
+
 
 ## portfolios
 | column name | data type | details |
