@@ -10,18 +10,12 @@
 | password_digest  | string  | not_null |
 | session_token  | string  | not_null, index, unique |
 
-## watchlists
-| column name | data type | details |
-| ------------- | ------------- |------------- |
-| id          | integer   | not null, primary key  |
-| user_id  | integer  | not null, foreign key (references users), indexed  |
-
 ## watchlistItems
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | asset_id  | integer  | not null, foreign key (references assets), indexed  |
-| watchlist_id  | integer  | not null, foreign key (references watchlists), indexed  |
+| user_id  | integer  | not null, foreign key (references users), indexed  |
 
 
 ## portfolios
