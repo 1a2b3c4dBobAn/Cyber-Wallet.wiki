@@ -22,6 +22,11 @@
 * GET /api/assets/:id -- returns a single asset
 * GET /api/assets/search?query=query_val -- searches assets
 
+### portfolio
+* GET /api/portfolio - add new fill
+
+### watchlist
+* GET /api/watchlist_items - add new fill
+
 ### fills
-* GET /api/fills - gets entire orderbook
 * POST /api/fills - add new fill
