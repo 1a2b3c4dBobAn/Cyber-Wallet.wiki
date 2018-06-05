@@ -11,14 +11,6 @@
 | password_digest  | string  | not_null |
 | session_token  | string  | not_null, index, unique |
 
-
-## portfolios
-| column name | data type | details |
-| ------------- | ------------- |------------- |
-| id          | integer   | not null, primary key  |
-| user_id  | integer  | not null, foreign key (references users), indexed  |
-| fills  | array  | not null, foreign key (references fills), indexed  |
-
 ## watchlists
 | column name | data type | details |
 | ------------- | ------------- |------------- |
@@ -32,7 +24,6 @@
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | user_id  | integer  | not null, foreign key (references users), indexed  |
-| portfolio_id  | integer  | not null, foreign key (references portfolios), indexed  |
 | price  | float  | not null |
 | size  | integer | not null |
 | side  | string  | not null |
