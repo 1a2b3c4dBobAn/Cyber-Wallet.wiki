@@ -7,7 +7,7 @@
 * / - homepage
 * /stocks/ :stockSymbol - stock show
 
-## Frontend Routes
+## Backend Routes
 
 ### users
 
@@ -23,7 +23,4 @@
 * GET /api/assets/search?&query=query_val -- searches assets
 
 ### fills
-
 * GET /api/fills - gets entire orderbook
-* GET /api/fills/:fill_id - gets a single order
-* POST /api/fills - places a new order
