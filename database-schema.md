@@ -36,7 +36,6 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
-| user_id  | integer  | not null, foreign key (references users), indexed  |
 | portfolio_id  | integer  | not null, foreign key (references portfolios), indexed  |
 | price  | float  | not null |
 | size  | integer | not null |
