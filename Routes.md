@@ -31,4 +31,5 @@
 * PATCH /api/users/:id/portfolios -- modifies the portfolio of a single user
 
 ### fills
-* GET /api/fills - gets entire orderbook
+* GET /api/users/:id/fills - gets entire orderbook
+* POST /api/users/:id/fills - add new fills
