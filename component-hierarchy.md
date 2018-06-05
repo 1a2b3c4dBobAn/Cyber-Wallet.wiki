@@ -16,9 +16,12 @@ Note: All other components are rendered inside of MainPage
 ![pic 0](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-05.jpg)
 
 ## Dashboard
-* StockIndexContainer
-  * StockIndex
-     * StockIndexItem
+*Portfolio Container
+  *PortfolioCharts
+
+* WatchListContainer
+  * WatchList
+     * WatchListItem
 
 ![pic 1](https://github.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/blob/master/cyber-wallet-canvas%20update%20pic1-01.jpg)
 
@@ -28,9 +31,9 @@ Note: All other components are rendered inside of MainPage
 
 ![pic 2](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-02.jpg)
 
-## Stock Transaction Form
-* StockFormContainer 
-  * StockForm
+## Fill Form
+* Fill FormContainer 
+  * FillForm
 
 ![pic 3](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-03.jpg)
 
