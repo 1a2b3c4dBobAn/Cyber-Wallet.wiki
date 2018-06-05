@@ -25,7 +25,7 @@
 
 ### watchlists
 
-* GET /api/watchlists/:watchlist_id - gets a user's watchlist
+* GET /api/watchlists - gets a user's watchlist
 * DELETE /api/watchlists/:watchlist_id - removes an asset from watchlist
 * POST /api/watchlists/:watchlist_id - adds an asset to watchlist
 
