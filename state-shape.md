@@ -7,14 +7,12 @@ const sampleState = {
         id: 1,
         userName: "Rich$Boi",
         email: "Rich$boi@ayeeeee.com",
-        buyingPower: 2000000
       },
 
       2: {
         id: 2,
         userName: "Paper$Boi",
         email: "Paper$boi@ayeeeee.com",
-        buyingPower: 1999000
       }
     },
 
@@ -22,12 +20,14 @@ const sampleState = {
     portfolios: {
       2: {
         id: 1,
-        userId: 2
+        userId: 2,
+        purchasePower: 1000000
       },
 
       2: {
         id: 2,
-        userId: 1
+        userId: 1,
+        purchasePower: 1000000
       }
     },
 
@@ -46,26 +46,26 @@ const sampleState = {
 
     watchlist: {
       1: {
-        asset_id: 2,
-        watchlist_id: 1
+        stockId: 2,
+        watchlistitemsId: 1
       },
 
       2: {
-        asset_id: 1,
-        watchlist_id: 3
+        stock_id: 1,
+        watchlistitemsId: 3
       },
 
       3: {
         id: 1,
-        asset_id: 1,
-        watchlist_id: 1
+        stockId: 1,
+        watchlistitemsId: 1
       }
     }
 
     fills: {
       1191: {
         id: 1191,
-        assetId: 4,
+        stockId: 4,
         userId: 1,
         price: 200,
         size: 20,
@@ -75,7 +75,7 @@ const sampleState = {
 
       1192: {
         id: 1192,
-        assetId: 1,
+        stockId: 1,
         userId: 2,
         price: 100,
         size: 10,
@@ -87,20 +87,20 @@ const sampleState = {
     prices: {
      1:{
        id: 1,
-       asset_symbol: 2,
+       stockSymbol: 2,
        function: TIME_SERIES_WEEKLY,
        close_prices: [9, 2, 5, 6, 6, 1, 3, 7 ]
        },
 
      2:{
        id: 1,
-       asset_symbol: 'AAPL',
+       stockSymbol: 'AAPL',
        function: 'TIME_SERIES_WEEKLY',
        close_prices: [100, 97, 95, 92, 95, 96, 94, 100, 97, 95, 92, 95, 96, 94, 92, 95, 96, 94,94,100, 97, 95 ,94, 92, 95, 96,]
        }
      },
 
-    assets: {
+    stocks: {
       1: {
         id: 1,
         symbol: "ECORP",
@@ -119,7 +119,7 @@ const sampleState = {
       errors: {
         login: ["Password does not match email"],
         tradeForm: ["Insufficient buying power."],
-        tradeForm: ["Insufficient number of assets."],
+        tradeForm: ["Insufficient number of stocks."],
       },
 
      session: {
