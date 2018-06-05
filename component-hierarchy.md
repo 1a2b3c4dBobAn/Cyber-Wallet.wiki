@@ -1,5 +1,7 @@
 # React Component Hierarchy with Wireframes
 
+* #Parts of Wireframes are not up-to-dated, will be refactored soon.
+
 ## Functional Component Hierarchy
 * Root
   * App
