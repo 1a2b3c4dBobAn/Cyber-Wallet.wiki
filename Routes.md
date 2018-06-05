@@ -23,12 +23,11 @@
 * GET /api/assets/search?&query=query_val -- searches assets
 
 ### watchlists
-* GET /api/users/:id/watchlists -- returns the watchlist of a single user
-* PATCH /api/users/:id/watchlists -- modifies the watchlist of a single user
+* GET /api/watchlists/:userId -- returns the watchlist of a single user
+* PATCH /api/watchlists/:userId -- modifies the watchlist of a single user
 
 ### portfolios
-* GET /api/users/:id/portfolios -- returns the portfolio of a single user
-* PATCH /api/users/:id/portfolios -- modifies the portfolio of a single user
+* GET /api/portfolios/:userId -- returns the portfolio of a single user
 
 ### fills
 * GET /api/users/:id/fills - gets entire orderbook
