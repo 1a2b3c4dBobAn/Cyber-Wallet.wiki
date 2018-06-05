@@ -23,5 +23,5 @@
 * GET /api/assets/search?&query=query_val -- searches assets
 
 ### fills
-* GET /api/users/:id/fills - gets entire orderbook
-* POST /api/users/:id/fills - add new fill
+* GET /api/fills - gets entire orderbook
+* POST /api/fills - add new fill
