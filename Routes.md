@@ -5,7 +5,6 @@
 * /login
 * /signup
 * / - homepage
-* / users/:userId - user dashboard
 * /stocks/ :stockSymbol - stock show
 
 ## Frontend Routes
