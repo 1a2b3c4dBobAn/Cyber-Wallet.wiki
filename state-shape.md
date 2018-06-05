@@ -22,32 +22,12 @@ const sampleState = {
     portfolios: {
       2: {
         id: 1,
-        userId: 2,
-        value: 1000,
-
-        // holdings are  asset_id: size , key-value pairs
-        // this object is dynamically updated by the Fills table.
-
-        holdings: {
-          5: 11,
-          9: 30,
-          20: 200
-        }
+        userId: 2
       },
 
       2: {
         id: 2,
-        userId: 1,
-        value: 1000,
-
-        // holdings are  asset_id: size , key-value pairs
-        // this object is dynamically updated by the Fills table.
-
-        holdings: {
-          2: 10,
-          4: 17,
-          19: 20
-        }
+        userId: 1
       }
     },
 
@@ -55,26 +35,38 @@ const sampleState = {
     watchlists: {
       1: {
         id: 1,
-        userId: 1,
-
-        // Watched assets are stored as an array of Asset.id values
-        assetId: [7]
+        userId: 1
       },
 
       2: {
         id: 2,
-        userId: 2,
-
-        // Watched assets are stored as an array of Asset.id values
-        assetId: [1]
+        userId: 2
       }
     },
+
+    watchlist: {
+      1: {
+        asset_id: 2,
+        watchlist_id: 1
+      },
+
+      2: {
+        asset_id: 1,
+        watchlist_id: 3
+      },
+
+      3: {
+        id: 1,
+        asset_id: 1,
+        watchlist_id: 1
+      }
+    }
 
     fills: {
       1191: {
         id: 1191,
         assetId: 4,
-        portfolioId: 10,
+        userId: 1,
         price: 200,
         size: 20,
         side: "sell",
@@ -84,7 +76,7 @@ const sampleState = {
       1192: {
         id: 1192,
         assetId: 1,
-        portfolioId: 2,
+        userId: 2,
         price: 100,
         size: 10,
         side: "buy",
@@ -95,15 +87,15 @@ const sampleState = {
     prices: {
      1:{
        id: 1,
-       asset_id: 2,
+       asset_symbol: 2,
        function: TIME_SERIES_WEEKLY,
        close_prices: [9, 2, 5, 6, 6, 1, 3, 7 ]
        },
 
      2:{
        id: 1,
-       asset_id: 10,
-       function: TIME_SERIES_WEEKLY,
+       asset_symbol: 'AAPL',
+       function: 'TIME_SERIES_WEEKLY',
        close_prices: [100, 97, 95, 92, 95, 96, 94, 100, 97, 95, 92, 95, 96, 94, 92, 95, 96, 94,94,100, 97, 95 ,94, 92, 95, 96,]
        }
      },
@@ -131,7 +123,6 @@ const sampleState = {
       },
 
      session: {
-        id: 100,
-        email: "test@test.com"
+        id: 100
       }
   };
