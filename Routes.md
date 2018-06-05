@@ -18,7 +18,7 @@
 * POST /api/session sign up or login
 * DELETE /api/session
 
-### assests
+### stocks
 * GET /api/assets/:id -- returns a single asset
 * GET /api/assets/search?&query=query_val -- searches assets
 
