@@ -5,7 +5,7 @@
 * /login
 * /signup
 * / -- homepage
-* /stocks/ :stockSymbol -- stock show
+* /assests/ :assetSymbol -- stock show
 
 ## Backend Routes
 
