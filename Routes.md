@@ -32,4 +32,4 @@
 
 ### fills
 * GET /api/users/:id/fills - gets entire orderbook
-* POST /api/users/:id/fills - add new fills
+* POST /api/users/:id/fills - add new fill
