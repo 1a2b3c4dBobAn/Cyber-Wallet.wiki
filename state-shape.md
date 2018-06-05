@@ -105,7 +105,7 @@ const sampleState = {
         id: 1,
         symbol: "ECORP",
         name: "E Corp",
-        description: "E Corp is a multinational conglomerate that makes..",
+        description: "E Corp is a multinational conglomerate.",
         ceo: "Phillip Price",
         latestPrice: 100
         }
