@@ -48,16 +48,6 @@
 | ceo  | string  | not_null |
 | latest_price  | float  | not_null |
 
-## prices
-
-| column name | data type | details |
-| ------------- | ------------- |------------- |
-| id          | integer   | not null, primary key |
-| asset_id  | array  | not null, foreign key (references assets), indexed  |
-| Last_refreshed  | string  | not null |
-| function  | string  | not_null |
-| time_zone  | string  | not_null |
-| close_prices  | array  | not_null |
 
 # Bonus Phase
 
