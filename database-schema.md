@@ -51,6 +51,8 @@
 | description  | integer  | not_null  |
 | ceo  | string  | not_null |
 
+## Bonus
+
 ## tags
 | column name | data type | details |
 | ------------- | ------------- |------------- |
