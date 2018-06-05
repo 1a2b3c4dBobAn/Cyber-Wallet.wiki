@@ -18,8 +18,8 @@ Note: All other components are rendered inside of MainPage
 ![pic 0](https://raw.githubusercontent.com/1a2b3c4dBobAn/cyber-wallet-c-hierarchy/master/cyber-wallet-canvas-05.jpg)
 
 ## Dashboard
-*Portfolio Container
-  *PortfolioCharts
+* Portfolio Container
+  * PortfolioCharts
 
 * WatchListContainer
   * WatchList
