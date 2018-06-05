@@ -4,14 +4,14 @@
 
 * /login
 * /signup
-* / - homepage
-* /stocks/ :stockSymbol - stock show
+* / -- homepage
+* /stocks/ :stockSymbol -- stock show
 
 ## Backend Routes
 
 ### users
 
-* POST /api/users - sign up
+* POST /api/users -- sign up
 
 ### sessions
 
