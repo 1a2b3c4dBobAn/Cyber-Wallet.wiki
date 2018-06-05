@@ -22,16 +22,6 @@
 * GET /api/assets/:id -- returns a single asset
 * GET /api/assets/search?&query=query_val -- searches assets
 
-### watchlists
-
-* GET /api/watchlists - gets a user's watchlist
-* DELETE /api/watchlists/:asset_id - removes an asset from watchlist
-* POST /api/watchlists/:asset_id - adds an asset to watchlist
-
-### portfolios
-* GET /api/portfolios/:portfolio_id - gets a user's portfolio
-* PATCH /api/portfolios/:portfolio_id - updates a user's portfolio
-
 ### fills
 
 * GET /api/fills - gets entire orderbook
