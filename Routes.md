@@ -26,8 +26,8 @@
 ### watchlists
 
 * GET /api/watchlists - gets a user's watchlist
-* DELETE /api/watchlists/:watchlist_id - removes an asset from watchlist
-* POST /api/watchlists/:watchlist_id - adds an asset to watchlist
+* DELETE /api/watchlists/:asset_id - removes an asset from watchlist
+* POST /api/watchlists/:asset_id - adds an asset to watchlist
 
 ### portfolios
 * GET /api/portfolios/:portfolio_id - gets a user's portfolio
