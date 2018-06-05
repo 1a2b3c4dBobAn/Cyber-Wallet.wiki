@@ -7,7 +7,6 @@
 | id          | integer   | not null, primary key  |
 | username  | string  |not null, indexed, unique  |
 | email  | string  |not null, unique  |
-| buying_power  | integer  | not_null  |
 | password_digest  | string  | not_null |
 | session_token  | string  | not_null, index, unique |
 
@@ -30,6 +29,7 @@
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | user_id  | integer  | not null, foreign key (references users), indexed  |
+| buying_power  | integer  | not_null  |
 
 
 ## fills
