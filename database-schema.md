@@ -46,7 +46,6 @@
 | name  | string  |not null, indexed, unique  |
 | description  | integer  | not_null  |
 | ceo  | string  | not_null |
-| latest_price  | float  | not_null |
 
 
 # Bonus Phase
