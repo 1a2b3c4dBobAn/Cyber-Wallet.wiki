@@ -18,12 +18,19 @@
 | user_id  | integer  | not null, foreign key (references users), indexed  |
 | asset_id  | array  | not null, foreign key (references assets), indexed  |
 
+## portfolios
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id          | integer   | not null, primary key  |
+| user_id  | integer  | not null, foreign key (references users), indexed  |
+
 
 ## fills
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | user_id  | integer  | not null, foreign key (references users), indexed  |
+| portfolio_id  | integer  | not null, foreign key (references portfolios), indexed  |
 | price  | float  | not null |
 | size  | integer | not null |
 | side  | string  | not null |
@@ -37,9 +44,6 @@
 | name  | string  |not null, indexed, unique  |
 | description  | integer  | not_null  |
 | ceo  | string  | not_null |
-
-
-# Bonus Phase
 
 ## tags
 | column name | data type | details |
