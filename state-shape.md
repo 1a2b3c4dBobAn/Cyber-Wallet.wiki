@@ -31,32 +31,21 @@ const sampleState = {
       }
     },
 
-
-    watchlists: {
-      1: {
-        id: 1,
-        userId: 1
-      },
-
-      2: {
-        id: 2,
-        userId: 2
-      }
-    },
-
     watchlist: {
       1: {
+        id: 1,
         stockId: 2,
         watchlistitemsId: 1
       },
 
       2: {
+        id: 2,
         stock_id: 1,
         watchlistitemsId: 3
       },
 
       3: {
-        id: 1,
+        id: 3,
         stockId: 1,
         watchlistitemsId: 1
       }
