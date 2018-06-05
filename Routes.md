@@ -20,8 +20,8 @@
 * DELETE /api/session
 
 ### assests
-GET /api/assets/:id - returns a single asset
-GET /api/assets/search?:query=query_val - searches assets
+* GET /api/assets/:id -- returns a single asset
+* GET /api/assets/search?&query=query_val -- searches assets
 
 ### watchlists
 
