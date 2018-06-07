@@ -43,18 +43,13 @@
 | id          | integer   | not null, primary key  |
 | symbol  | string  |not null, indexed, unique  |
 | name  | string  |not null, indexed, unique  |
-| description  | integer  | not_null  |
-| ceo  | string  | not_null |
+| lastsale  | integer  | not_null  |
+| marketcap  | string  | not_null |
+| ipoyear  | string  | not_null |
+| summaryquote  | string  | not_null |
 
-## Bonus
 
 ## tags
-| column name | data type | details |
-| ------------- | ------------- |------------- |
-| id          | integer   | not null, primary key  |
-| tagtext  | string  |not null  |
-
-## taggings
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
