@@ -31,6 +31,7 @@
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
 | user_id  | integer  | not null, foreign key (references users), indexed  |
+| stock_id  | integer  | not null, foreign key (references stocks), indexed  |
 | price  | float  | not null |
 | size  | integer | not null |
 | side  | string  | not null |
