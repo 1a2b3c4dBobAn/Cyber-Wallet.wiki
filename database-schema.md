@@ -46,11 +46,12 @@
 | last_sale  | integer  | not_null  |
 | market_cap  | string  | not_null |
 | ipo_year  | string  | not_null |
+| sector  | string  | not_null |
+| industry  | string  | not_null |
 | summary_quote  | string  | not_null |
 
 
-## tags
+## collections
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id          | integer   | not null, primary key  |
-| tagtext  | string  |not null  |
