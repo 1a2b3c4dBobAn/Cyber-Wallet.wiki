@@ -2,6 +2,12 @@
 Cyber-Wallet, a Robinhood clone, is a stock investment simulator application that allows users to check traded companies and exchange-traded funds listed on U.S. stock exchanges.
 
 
+* User Authentication
+* Stock Show Page
+* Transaction module & Watchlist module
+* User Dashboard
+
+
 
 ## Schedule
 ### 1. Hosting on Heroku (06/05/2018)
