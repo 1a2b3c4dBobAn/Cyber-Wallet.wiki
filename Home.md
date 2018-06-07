@@ -2,7 +2,7 @@ Welcome to the Cyber-Wallet wiki!
 
 # Cyber-Wallet Design Documents
 
-Cyber-Wallet Live Demo
+Cyber-Wallet [Live Demo](https://cyber-wallet.herokuapp.com/#/login)
 
 
 * [ MVP List](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/mvp-list)
