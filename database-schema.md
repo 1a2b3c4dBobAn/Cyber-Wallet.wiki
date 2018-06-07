@@ -43,10 +43,10 @@
 | id          | integer   | not null, primary key  |
 | symbol  | string  |not null, indexed, unique  |
 | name  | string  |not null, indexed, unique  |
-| lastsale  | integer  | not_null  |
-| marketcap  | string  | not_null |
-| ipoyear  | string  | not_null |
-| summaryquote  | string  | not_null |
+| last_sale  | integer  | not_null  |
+| market_cap  | string  | not_null |
+| ipo_year  | string  | not_null |
+| summary_quote  | string  | not_null |
 
 
 ## tags
