@@ -6,8 +6,6 @@ Cyber-Wallet
 
 [Live Demo](https://cyber-wallet.herokuapp.com/#/login)
 
-![test](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/blob/master/ReadmeGif/DashBoard_show.gif)
-
 * [ MVP List](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/mvp-list)
 
 * [Component Hierarchy with Wireframes](https://github.com/1a2b3c4dBobAn/Cyber-Wallet/wiki/component-hierarchy)
