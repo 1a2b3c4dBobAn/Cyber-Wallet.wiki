@@ -49,9 +49,3 @@
 | sector  | string  | not_null |
 | industry  | string  | not_null |
 | summary_quote  | string  | not_null |
-
-
-## collections
-| column name | data type | details |
-| ------------- | ------------- |------------- |
-| id          | integer   | not null, primary key  |
